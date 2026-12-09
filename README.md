@@ -1,5 +1,7 @@
 # Programación orientada a objetos en Java
 
+[![CI](https://github.com/chiissuu/java-oop-practices/actions/workflows/ci.yml/badge.svg)](https://github.com/chiissuu/java-oop-practices/actions/workflows/ci.yml) [![Licencia: MIT](https://img.shields.io/badge/licencia-MIT-green)](LICENSE)
+
 Prácticas evaluables de **Programación Orientada a Objetos** de 2º de Ingeniería del Software (curso 2025-2026). Empiezan por la sintaxis básica de Java y avanzan hasta clases, enumerados, colecciones, herencia, clases abstractas e interfaces.
 
 Cada práctica tiene su código, comentado paso a paso, y su memoria en PDF con las capturas de la ejecución.
@@ -69,6 +71,10 @@ java -cp out com.utad.poo.tema3.practica3.PartidaMaximos
 ```
 
 Cambia la última línea por la clase con `main` que quieras ejecutar, por ejemplo `com.utad.poo.tema2.practica2.Ahorcado` o `com.utad.poo.tema4.practica1.Scheduler`. También se puede importar la carpeta `src` como proyecto en Eclipse o IntelliJ.
+
+## Licencia
+
+Distribuido bajo la licencia MIT. Consulta el archivo [LICENSE](LICENSE).
 
 ## Autor
 
